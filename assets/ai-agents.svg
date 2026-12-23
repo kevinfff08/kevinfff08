@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="40" role="img" aria-labelledby="label">
+  <title id="label">Agents</title>
+  <style>
+    text { font: 500 14.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; fill: #185168; }
+    rect { width: calc(100% - 13px); fill: #f3f8fa; stroke: #d6e6eb; }
+    path { stroke: #528694; transform: translateX(100%); }
+    .compact { display: none; }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #c2eaf1; }
+      rect { fill: #162832; stroke: #284550; }
+      path { stroke: #70bdc9; }
+    }
+    @media (max-width: 158px) {
+      path { display: none; }
+      .wide { transform: translateX(calc(50% - 21px)); text-anchor: middle; }
+      text { font-size: 13px; }
+    }
+    @media (max-width: 127px) {
+      rect { x: 3px; width: calc(100% - 6px); rx: 6px; }
+      .wide { display: none; }
+      .compact { display: inline; }
+      text { font-size: 12px; }
+    }
+    @media (max-width: 81px) { text { font-size: 11px; } }
+    @media (max-width: 64px) { text { font-size: 10px; } }
+  </style>
+  <rect x="6.5" y=".5" width="93%" height="39" rx="8"/>
+  <text class="wide" x="21" y="25">Agents</text>
+  <path d="M-28 16l4 4-4 4" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <g class="compact" text-anchor="middle">
+    <text x="50%" y="24">Agents</text>
+  </g>
+</svg>
