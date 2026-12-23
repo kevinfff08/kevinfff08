@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="184" height="44" viewBox="0 0 184 44" role="img" aria-labelledby="title">
+  <title id="title">Others</title>
+  <style>
+    svg { color: #147986; }
+    text { fill: #1f2937; }
+    @media (prefers-color-scheme: dark) {
+      svg { color: #74d3d6; }
+      text { fill: #e6edf3; }
+    }
+  </style>
+  <g transform="translate(1 6)" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path fill="currentColor" fill-opacity=".08" d="M16 9Q10 5 2.5 6V25Q10 24 16 28Q22 24 29.5 25V6Q22 5 16 9Z"/>
+      <path d="M16 9V28M7 11Q10 11 12 12M7 16Q10 16 12 17M20 12Q22 11 25 11M20 17Q22 16 25 16" stroke-width="1.45"/>
+  </g>
+  <text x="46" y="28" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="17" font-weight="600">Others</text>
+  <path stroke="#8997a5" stroke-opacity=".35" d="M170.5 11v22"/>
+</svg>
