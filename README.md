@@ -1,30 +1,22 @@
-<p align="center">
-  <img src="./assets/navigation.svg" width="100%" alt="Repository Navigation">
+<p>
+  <img src="./assets/research.svg" width="184" align="absmiddle" alt="Research">
+  <a href="https://github.com/kevinfff08?tab=repositories&amp;q=topic%3Aai4math">AI4Math</a>&emsp;·&emsp;
+  <a href="https://github.com/kevinfff08?tab=repositories&amp;q=topic%3Aworld-models">World Models</a>&emsp;·&emsp;
+  <a href="https://github.com/kevinfff08?tab=repositories&amp;q=topic%3Apublication">Publication</a>
 </p>
 
-<table align="center">
-  <tr>
-    <td width="400" align="center" valign="top">
-      <h3>🔬&nbsp; Research</h3>
-      <p><a href="https://github.com/kevinfff08?tab=repositories&amp;q=topic%3Aai4math">AI4Math</a></p>
-      <p><a href="https://github.com/kevinfff08?tab=repositories&amp;q=topic%3Aworld-models">World Models</a></p>
-      <p><a href="https://github.com/kevinfff08?tab=repositories&amp;q=topic%3Apublication">Publication</a><br>&nbsp;</p>
-    </td>
-    <td width="400" align="center" valign="top">
-      <h3>🧩&nbsp; Applications</h3>
-      <p><a href="https://github.com/kevinfff08?tab=repositories&amp;q=topic%3Aai-agents">Agents</a></p>
-      <p><a href="https://github.com/kevinfff08?tab=repositories&amp;q=topic%3Adeveloper-tools">Developer Tools</a></p>
-      <p><a href="https://github.com/kevinfff08?tab=repositories&amp;q=topic%3Agames">Games</a><br>&nbsp;</p>
-    </td>
-    <td width="400" align="center" valign="top">
-      <h3>📚&nbsp; Others</h3>
-      <p><a href="https://github.com/kevinfff08?tab=repositories&amp;q=topic%3Ata-materials">TA Materials</a></p>
-      <p><a href="https://github.com/kevinfff08?tab=repositories&amp;q=topic%3Alearning-materials">Personal Learning Materials</a></p>
-      <p><a href="https://github.com/kevinfff08?tab=repositories&amp;q=topic%3Aonline-courses">Online Courses</a><br>&nbsp;</p>
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  <a href="https://github.com/kevinfff08?tab=repositories"><strong>View all repositories &nbsp;→</strong></a>
+<p>
+  <img src="./assets/applications.svg" width="184" align="absmiddle" alt="Applications">
+  <a href="https://github.com/kevinfff08?tab=repositories&amp;q=topic%3Aai-agents">Agents</a>&emsp;·&emsp;
+  <a href="https://github.com/kevinfff08?tab=repositories&amp;q=topic%3Adeveloper-tools">Developer Tools</a>&emsp;·&emsp;
+  <a href="https://github.com/kevinfff08?tab=repositories&amp;q=topic%3Agames">Games</a>
 </p>
+
+<p>
+  <img src="./assets/others.svg" width="184" align="absmiddle" alt="Others">
+  <a href="https://github.com/kevinfff08?tab=repositories&amp;q=topic%3Ata-materials">TA Materials</a>&emsp;·&emsp;
+  <a href="https://github.com/kevinfff08?tab=repositories&amp;q=topic%3Alearning-materials">Personal Learning Materials</a>&emsp;·&emsp;
+  <a href="https://github.com/kevinfff08?tab=repositories&amp;q=topic%3Aonline-courses">Online Courses</a>
+</p>
+
+<p align="right"><a href="https://github.com/kevinfff08?tab=repositories">View all repositories →</a></p>
